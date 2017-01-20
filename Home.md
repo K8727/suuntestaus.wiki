@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * K8727
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
