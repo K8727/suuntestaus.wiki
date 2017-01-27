@@ -1,12 +1,11 @@
 # Profiili Olli opiskelija
 
-Keksi näitä lisää!
 
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
-  * Olli Opiskelija
-  * Olli on 25 vuotias opiskelija. 
-  * Hänen on tarkoitus valmistua JAMK:sta vuoden sisään. Opinnäytetyö tekeillä. 
+  * Outi Opiskelija
+  * Outi on 27 vuotias opiskelija. 
+  * Hänen on tarkoitus valmistua JAMK:sta joskus viimeisellä mahdollisella hetkellä. Opinnäytetyö ei edes mielessä vielä. 
   * Arvo: Uskalikot, vaikuttajat
 
 
@@ -16,4 +15,4 @@ Asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä pelaa e-sportseja.
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona läppäri.
