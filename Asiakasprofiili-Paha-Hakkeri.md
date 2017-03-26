@@ -2,16 +2,16 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
-  * Olivia Ohjaaja
-  * Olivia on 25 vuotta JAMK:ssa opettajana työskennellyt opettaja.
-  * Kärsii päivät duunissa ja illat katsoo salkkareita repeatilla.
+  * Paha Hakkeri
+  * Paha Hakkeri on 12 vuotias internetin ritari.
+  * Nukkuu päivät ja yöt pyörii tor-verkossa.
   * Arvo: Uskalikot, vaikuttajat
 
 
 ### Ryhmä/segmentti:
 
-Käyttäjä
+Mahdollinen uhkaaja
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona putkitöllö.
+Kotona käytössä monipuoliset tietotekniset välineet.
