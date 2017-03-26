@@ -45,12 +45,12 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-*[Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
-*[Opiskelija Olli](Asiakasprofiili-Olli-Opiskelija)
-*[Opiskelija Outi](Asiakasprofiili-Outi-Opiskelija)
-*[Yritys XYZ](Asiakasprofiili-Yritys-XYZ)
-*[Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
-*[Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
+* [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
+* [Opiskelija Olli](Asiakasprofiili-Olli-Opiskelija)
+* [Opiskelija Outi](Asiakasprofiili-Outi-Opiskelija)
+* [Yritys XYZ](Asiakasprofiili-Yritys-XYZ)
+* [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
+* [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
