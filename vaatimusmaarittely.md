@@ -49,8 +49,8 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 * [Opiskelija Olli](Asiakasprofiili-Olli-Opiskelija)
 * [Opiskelija Outi](Asiakasprofiili-Outi-Opiskelija)
 * [Yritys XYZ](Asiakasprofiili-Yritys-XYZ)
-* [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
-* [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
+* [Paha Hakkeri](Asiakasprofiili-Paha-Hakkeri)
+* [Koulutusvastaava Kalle](Asiakasprofiili-kv)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
