@@ -45,7 +45,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Ohjaaja Olivia](#Asiakasprofiili-Olivia-Ohjaaja)
+[Ohjaaja Olivia](\Asiakasprofiili-Olivia-Ohjaaja)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
