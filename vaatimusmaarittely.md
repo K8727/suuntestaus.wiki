@@ -19,11 +19,11 @@
 
 ## Johdatus
 
-Vaatimusmäärittelyn aiheena on Karo Saharisen ajatus opinnäytetyön ympärillä pyörivän paperisodan vähentäminen ja sen saattaminen tälle vuosikymmenelle käyttäen nollia ja ykkösiä. Tarkemmin tässä keskitytään arviointiosioon.
+Vaatimusmäärittelyn aiheena on Karo Saharisen ajatus opinnäytetyön ympärillä pyörivän paperisodan vähentäminen ja sen saattaminen tälle vuosituhannelle käyttäen nollia ja ykkösiä. Tarkemmin tässä keskitytään arviointiosioon.
 
 ### Palvelukuvaus
 
-Oppilas palauttaa opinnäytetyön nettiin, josta se tulee arvostelijoiden saataville ja arvosteltavaksi
+Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön, linkin arviointikriteereihin ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvioijat lukevat opinnäytetyön(koneella tai tulostaen) ja menevät sen jälkeen yksilöidyn linkin kautta arviointityökaluun täyttämään arvioinnin ja palauttamaan sen. Arvioija saa palautuksesta vahvistuksen emailiin. Arvostelujen ollessa valmiita Opiskelija Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. (Opiskelija korjaa työtä tarvittaessa ja palauttaa työn uudestaan) 
 
 ### Vaatimusmäärittelytyön tilaaja
 
