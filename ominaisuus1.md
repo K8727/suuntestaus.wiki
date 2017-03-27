@@ -1,7 +1,7 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Miikka Mutanen
+* Status (Hyväksytty)
 
 ### Kuvaus
 
