@@ -23,7 +23,7 @@ Vaatimusmäärittelyn aiheena on Karo Saharisen ajatus opinnäytetyön ympärill
 
 ### Palvelukuvaus
 
-Oppilas palauttaa opinnäytetyön nettiin, josta se tulee arvostelijoiden 
+Oppilas palauttaa opinnäytetyön nettiin, josta se tulee arvostelijoiden saataville ja arvosteltavaksi
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -58,13 +58,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakaspolku (Customer Journey)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvostelujen ollessa valmiita Opiskelija Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. 
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
