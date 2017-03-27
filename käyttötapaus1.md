@@ -5,7 +5,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](https://github.com/K8727/suuntestaus/blob/master/k%C3%A4ytt%C3%B6tapaus1.png)
 
 
 
