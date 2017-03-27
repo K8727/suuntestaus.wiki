@@ -60,7 +60,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvostelujen ollessa valmiita Opiskelija Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](asiakaspolku.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
