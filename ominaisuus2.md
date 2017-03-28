@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Personoitu linkki
 
 * Ominaisuuden vastuuhenkilö: Miikka Mutanen
 * Status (Hyväksytty)
@@ -34,7 +34,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Linkkiä ei voida päätellä tai arvata mistään
-* 
+* Palvelu käyttää https-salausta
+* Linkin on saavuttava sähköpostiin 12 tunnin sisällä
 
 ### Ominaisuuteen liittyvät rajaukset
 
