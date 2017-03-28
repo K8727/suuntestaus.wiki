@@ -1,7 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## Olli Opiskelija arvioi itsensä
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Olli opiskelija saa linkin itsearviointiin ja täyttää ja palauttaa sen.
 
 ## Kuva
 
@@ -10,11 +9,11 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Miikka Mutanen
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 28.3.2017
+  * Prosessi
+  * Arviointi
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
@@ -29,24 +28,22 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
+  * 1	Olli Opiskelija saa sähköpostiin viestin opinnäytetyön palautuksen jälkeen ja se sisältää linkin palveluun itsearviointiin.
+  * 2	Olli Opiskelija klikkaa arvioinnin linkkiä sähköpostista ja pääsee palveluun itsearviointiin 
 (P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 3	Olli täyttää arviointilomakkeen samalla seuraten arviointikriteerejä, että osaa arvioida itsensä
+  * 4	Täytettyään lomakkeen Olli painaa lähetä nappia ja itsearviointi tallentuu tietokantaan.
+(P2)
+  * 5	Kaiken onnistuessa Olli siirtyy sivulla, jossa lukee arvioinnin tallennus onnistuu ja saa vahvistuksen sähköpostiinsa onnistuneesta arvioinnista
 
 ### Poikkeukset
  
    * P1	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+Linkki ei toimi. Käyttäjä saa virheilmoituksen ja kehotuksen kokeilla myöhemmin uudelleen
 
   * P2	
+Arviointilomakkeen tietojen tallennus ei onnistu. Käyttäjä saa virheilmoituksen ja palautuu takaisin arviointilomakkeelle.
 	
 ### Lopputulos	
 
@@ -56,16 +53,8 @@ Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.100/päivässä
+6 kertaa per opinnäytetyöntekijä
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
