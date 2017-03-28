@@ -1,19 +1,17 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Varmistusviesti arvioinnin palautuksesta
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Miikka Mutanen
+* Status (Hyväksytty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Jokainen käyttäjä saa varmistusviestin sähköpostiinsa täytettyään ja palautettuaan arviointilomakkeen.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 2](käyttötapaus2)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
@@ -29,8 +27,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä voi muuttaa tarvittaessa sähköpostiosoitteensa mihin viestin haluaa
+* Käyttäjän tiedot ovat palvelussa ja sähköpostiosoite haetaan näkyville automaattisesti
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
