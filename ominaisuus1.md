@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Pilveen
 
 * Ominaisuuden vastuuhenkilö: Miikka Mutanen
 * Status (Hyväksytty)
@@ -33,6 +33,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Opinnäytetyö voi olla .docx 
 * Opinnäytetyö voi olla .pdf
+* Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana
 
 ### Ominaisuuteen liittyvät rajaukset
 
