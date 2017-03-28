@@ -28,6 +28,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä voi lisätä kommentin tiedoston yhteyteen
+* Käyttäjä kirjautuu tunnuksilla Optimaan
+* Käyttäjän pitää tallentaa tietonsa Optimaan
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
