@@ -47,22 +47,14 @@ Opinnäytetyön tallennus ei onnistu, järjestelmä pyytää käyttäjää talle
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
+Olli Opiskelija tallensi opinnäytetyön optimaan, josta palvelu latasi sen pilveen ja lähetti Olli Opiskelijalle varmistuksen onnistuneesta tallentamisesta sähköpostiin. 
 Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
 Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.100/päivässä
+Tämä tapahtuu noin 20/viikossa
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
