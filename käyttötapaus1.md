@@ -1,7 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## OPINNÄYTETYÖN PALAUTUS
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Oppilas palauttaa opinnäytetyön optimaan, josta se ladataan pilveen talteen arvioitavien käytettäväksi.
 
 ## Kuva
 
@@ -10,43 +9,41 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Miikka Mutanen
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 28.3.2017/v1.0
+  * Prosessi	
+  * Opinnäytetyön tallentaminen
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Oppilas/käyttäjä kaikki oikeudet
+  * Palvelu lukuoikeus optimaan 
+  * Palvelu kaikki oikeudet pilveen
 
 ### Esitiedot/ehdot	
 
   * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Oppilas on kirjautunut optimaan omilla tunnuksillaan.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
+  * 1	Oppilas kirjautuu optimaan omilla tunnuksillaan
 (P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 2	Oppilas lataa opinnäytetyön sille tarkoitettuun kansioon ja lisää halutessaan kommentin
+(P2)
+  * 3	Palvelu saa optimasta tarvittavat tiedot optimasta ja opinnäytetyön joka tallennetaan pilveen talteen arvostelijoita varten.
+  * 4   Palvelu lähettää onnistuneesta tallennuksesta oppilaalle vahvistuksen sähköpostiin.	
 
 ### Poikkeukset
  
    * P1	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
+Oppilaan kirjautuminen Optimaan ei onnistu. Katso tarkemmin Optiman tiedoista
 
   * P2	
+
+Opinnäytetyön tallennus ei onnistu, järjestelmä pyytää käyttäjää tallentamaan opinnäytetyön uudestaan.
 	
 ### Lopputulos	
 
