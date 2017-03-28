@@ -30,7 +30,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjä voi lisätä kommentin tiedoston yhteyteen
 * Käyttäjä kirjautuu tunnuksilla Optimaan
 * Käyttäjän pitää tallentaa tietonsa Optimaan
-
+* Palvelua voi käyttää pelkällä näppäimistöllä
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
