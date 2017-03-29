@@ -15,7 +15,7 @@ Olli Opiskelija palauttaa opinnäytetyön optimaan, josta se ladataan pilveen ta
   * Prosessi	
   * Opinnäytetyön tallentaminen
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * Olli Opiskelija/käyttäjä kaikki oikeudet
   * Palvelu lukuoikeus optimaan 
@@ -57,13 +57,7 @@ Sähköpostin lähetys ei onnistu. Palvelu yrittää uudelleen niin pitkään, e
 ### Lopputulos	
 
 Olli Opiskelija tallensi opinnäytetyön optimaan, josta palvelu latasi sen pilveen ja lähetti Olli Opiskelijalle varmistuksen onnistuneesta tallentamisesta sähköpostiin. 
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
 
 ### Käyttötiheys	
 
 Tämä tapahtuu noin 20/viikossa
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
