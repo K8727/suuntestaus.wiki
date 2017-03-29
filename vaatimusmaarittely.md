@@ -23,7 +23,7 @@ Vaatimusmäärittelyn aiheena on Karo Saharisen ajatus opinnäytetyön ympärill
 
 ### Palvelukuvaus
 
-
+Jamkin opinnäytetyön arvostelun siirtäminen sähköiseen muotoon ja internettiin.
 
 ### Vaatimusmäärittelytyön tilaaja
 
