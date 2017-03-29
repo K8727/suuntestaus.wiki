@@ -23,7 +23,6 @@ Olli Opiskelija palauttaa opinnäytetyön optimaan, josta se ladataan pilveen ta
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
   * Olli Opiskelija on kirjautunut optimaan omilla tunnuksillaan.
 
 ### Käyttötapauksen kuvaus
