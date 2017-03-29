@@ -23,7 +23,7 @@ Vaatimusmäärittelyn aiheena on Karo Saharisen ajatus opinnäytetyön ympärill
 
 ### Palvelukuvaus
 
-Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön, linkin arviointikriteereihin ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvioijat lukevat opinnäytetyön(koneella tai tulostaen) ja menevät sen jälkeen yksilöidyn linkin kautta arviointityökaluun täyttämään arvioinnin ja palauttamaan sen. Arvioija saa palautuksesta vahvistuksen emailiin. Arvostelujen ollessa valmiita Opiskelija Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. (Opiskelija korjaa työtä tarvittaessa ja palauttaa työn uudestaan) 
+
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -35,7 +35,7 @@ Toimittajana toimii Jamkin opiskelija Miikka Mutanen
 
 ## Asiakastarina
 
-TODO: selittele
+Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön, linkin arviointikriteereihin ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvioijat lukevat opinnäytetyön(koneella tai tulostaen) ja menevät sen jälkeen yksilöidyn linkin kautta arviointityökaluun täyttämään arvioinnin ja palauttamaan sen. Arvioija saa palautuksesta vahvistuksen emailiin. Arvostelujen ollessa valmiita Opiskelija Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. (Opiskelija korjaa työtä tarvittaessa ja palauttaa työn uudestaan). Lopulta arvioijien kokouksen jälkeen ja arvosanan kirjauduttua Asioon Olli pääsee ansaitulle palkinto oluelle.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
@@ -91,17 +91,19 @@ Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on a
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQS001 | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQS002 | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQS001 | Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana | Suorituskyky | Kuka vastaa | 
+| REQS002 | Palvelun toimittava vanhemmallakin raudalla | Suorituskyky | Kuka vastaa | 
 
 
-### Luotettavuus?
+### Muut?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQL001 | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQL002 | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQL003 | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQL001 | Linkin on saavuttava sähköpostiin 12 tunnin sisällä | Luotettavuus | Kuka vastaa | 
+| REQL002 | Opinnäytetyö voi olla .docx | Luotettavuus | Kuka vastaa | 
+| REQL003 | Opinnäytetyö voi olla .pdf | Luotettavuus | Kuka vastaa | 
+| REQL004 | Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana | Luotettavuus | Kuka vastaa | 
+| REQL005 | Opinnäytetyö ei voi olla mikään muu tiedosto | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
@@ -109,16 +111,16 @@ Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on a
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQT001 | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQT002 | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQT001 | Linkkiä ei voida päätellä tai arvata mistään | Tietoturva | Kuka vastaa | 
+| REQT002 | Palvelu käyttää https-salausta | Tietoturva | Kuka vastaa | 
 
 
 ### Käytettävyys
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQK001 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQK002 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQK001 | Varmistusviestin oltava helppo lukuinen | Käytettävyys | Kuka vastaa | 
+| REQK002 | Fontin on oltava comic sans | Käytettävyys | Kuka vastaa | 
 
 
 
