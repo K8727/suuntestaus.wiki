@@ -15,10 +15,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
-TODO
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+
+* Käyttäjänä haluan, että sähköposti ei sisällä liitetiedostoja, koska pelkään viruksia.
+* Ylläpitäjänä haluan, että sähköposti viestiä varten on olemassa pohja joka muuttuu vain vähän per käyttäjä.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
