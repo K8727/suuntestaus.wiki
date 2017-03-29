@@ -3,8 +3,6 @@
   * Olli Opiskelija
   * Olli on 25 vuotias opiskelija. 
   * Hänen on tarkoitus valmistua JAMK:sta vuoden sisään. Opinnäytetyö tekeillä. 
-  * Arvo: Uskalikot, vaikuttajat
-
 
 ### Ryhmä/segmentti:
 
