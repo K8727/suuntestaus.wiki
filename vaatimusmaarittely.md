@@ -117,7 +117,7 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQK001 | Varmistusviestin oltava helppo lukuinen |
-| REQK002 | Fontin on oltava comic sans |
+| REQK002 | Palvelun oltava selkeä ja yksinkertainen |
 
 
 ## Palvelu MockUp-prototyyppi
