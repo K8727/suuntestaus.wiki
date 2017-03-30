@@ -9,40 +9,36 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Voidaanko palvelua käyttää pelkällä näppäimistöllä ilman hiiren apua.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+* REQ004
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Palvelu melkein valmis
+* Arvioinnin palautus mahdollinen
 
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Mennään palvelun etusivulle
+ 2. Revitään hiiri irti koneesta 
+ 3. Valitaan kieli
+ 4. Mennään itse arviointi sivulle 
+ 5. Täytetään arviointi 
+ 6. Palautetaan arviointi
+ 7. Tässä vaiheessa hiiri voidaan kiinnittää takaisin
+ 8. Tarkastetaan saatiinko varmistusviesti sähköpostiin
  
-### Huomioitava testin aikana
-
-* Huomio 1
-
 ### Testin lopputilanne (End-State)
 
+Arviointi on palautettu ja varmistusviesti on näkyvissä sähköpostissa
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: täytetty ja palautettu arviointi ilman hiiren apua 
+* FAIL: Ei päästä loppuun asti
