@@ -14,7 +14,7 @@ Pääseekö käyttäjä omaan arviointiinsa suoraan ilman mitään kirjautumisia
 ### Lähde testille
 
 * REQ006
-* Ominaisuus Personoitu linkki
+* Ominaisuus [Personoitu linkki](ominaisuus1)
 
 ### Alkutilanne (Pre-state): 
 
