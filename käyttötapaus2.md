@@ -1,6 +1,6 @@
-## Olli Opiskelija arvioi itsensä
+## Olli Oppilas arvioi itsensä
 
-Olli opiskelija saa linkin itsearviointiin ja täyttää ja palauttaa sen.
+Olli oppilas saa linkin itsearviointiin ja täyttää ja palauttaa sen.
 
 ## Kuva
 
@@ -26,8 +26,8 @@ Olli opiskelija saa linkin itsearviointiin ja täyttää ja palauttaa sen.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Olli Opiskelija saa sähköpostiin viestin opinnäytetyön palautuksen jälkeen ja se sisältää linkin palveluun itsearviointiin.
-  * 2	Olli Opiskelija klikkaa arvioinnin linkkiä sähköpostista ja pääsee palveluun itsearviointiin 
+  * 1	Olli Oppilas saa sähköpostiin viestin opinnäytetyön palautuksen jälkeen ja se sisältää linkin palveluun itsearviointiin.
+  * 2	Olli Oppilas klikkaa arvioinnin linkkiä sähköpostista ja pääsee palveluun itsearviointiin 
 (P1)
   * 3	Olli täyttää arviointilomakkeen samalla seuraten arviointikriteerejä, että osaa arvioida itsensä
   * 4	Täytettyään lomakkeen Olli painaa lähetä nappia ja itsearviointi tallentuu tietokantaan.
@@ -45,7 +45,7 @@ Arviointilomakkeen tietojen tallennus ei onnistu. Käyttäjä saa virheilmoituks
 	
 ### Lopputulos	
 
-Olli Opiskelijan itsearviointi tallennetaan palveluun.
+Olli Oppilaan itsearviointi tallennetaan palveluun.
 
 ### Käyttötiheys	
 
