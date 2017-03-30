@@ -9,41 +9,30 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-
+Pääseekö käyttäjä omaan arviointiinsa suoraan ilman mitään kirjautumisia
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+* REQ006
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Palvelun runko, esitietojen lataus arvostelijoista, personoidun sähköpostin lähetys
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 
-### Huomioitava testin aikana
-
-* Huomio 1
+ 1. Arvioija saa sähköpostiviestin palvelulta, jossa linkki palveluun
+ 2. Arvioija painaa personoitua linkkiä sähköpostiviestistä
+ 3. Arvioija saapuu palvelun etusivulle, jossa arvioijan tietoja
 
 ### Testin lopputilanne (End-State)
 
+Arvioija on saapunu palvelun etusivulle. Pitemmälle ei ole tarvetta päästä.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Arvioija näkee omia tietojaan palvelun etusivulla
+* FAIL: Jos kaikki askeleet eivät mene läpi
