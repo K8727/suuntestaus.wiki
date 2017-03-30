@@ -9,40 +9,35 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Tallentuuko opinnäytetyö oikeaan paikkaan ja saako käyttäjä oikean latauslinkin sähköpostiinsa.
 
 ### Lähde testille
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+* [Ominaisuus Pilveen](https://github.com/K8727/suuntestaus/wiki/ominaisuus1)
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Tallennustilaa opinnäytetöitä varten
+* Palvelu osaa lähettää latauslinkin käyttäjälle
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Opiskelija kirjautuu Optimaan
+ 2. Opiskelija palauttaa opinnäytetyön Optimaan
+ 3. Opiskelija saa varmistuksen ja latauslinkin sähköpostiinsa
+ 4. Ladataan opinnäytetyö 
  
-### Huomioitava testin aikana
-
-* Huomio 1
 
 ### Testin lopputilanne (End-State)
 
+Ladattu opinnäytetyö avattu koneelle.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Opinnäytetyö saatiin ladattua
+* FAIL: Opinnäytetyötä ei löytynyt
