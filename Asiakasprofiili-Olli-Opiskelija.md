@@ -1,6 +1,6 @@
-# Profiili Olli opiskelija
+# Profiili Oppilas Olli
 
-  * Olli Opiskelija
+  * Oppilas Olli
   * Olli on 25 vuotias opiskelija. 
   * Hänen on tarkoitus valmistua JAMK:sta vuoden sisään. Opinnäytetyö tekeillä. 
 
