@@ -75,7 +75,7 @@ Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on a
 | REQ007 | Käyttäjä voi klikata linkkia suoraan sähköpostista | Mikä osa-alue | Kuka vastaa | 
 | REQ008 | Käyttäjä voi muuttaa tarvittaessa sähköpostiosoitteensa mihin viestin haluaa | Mikä osa-alue | Kuka vastaa | 
 | REQ009 | Käyttäjän tiedot ovat palvelussa ja sähköpostiosoite haetaan näkyville automaattisesti | Mikä osa-alue | Kuka vastaa | 
-| REQ010 | Kielen valinta mahdollista | Mikä osa-alue | Kuka vastaa | 
+| REQ010 | Kieli voitava valita suomen, ruotsin ja englannin väliltä | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
