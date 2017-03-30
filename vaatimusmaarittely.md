@@ -130,11 +130,9 @@ TODO:piirtele
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](ominaisuus1) | | |
-| [Ominaisuus 2](ominaisuus2) | | |
-| [Ominaisuus 3](ominaisuus3) | | |
+* [Ominaisuus Pilveen](ominaisuus1)
+* [Ominaisuus Personoitu linkki](ominaisuus2)
+* [Ominaisuus Varmistusviesti arvioinnin palautuksesta](ominaisuus3)
 
 ## Testitapaukset
 
