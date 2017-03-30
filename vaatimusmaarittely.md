@@ -136,3 +136,11 @@ TODO:piirtele
 | [Ominaisuus 1](ominaisuus1) | | |
 | [Ominaisuus 2](ominaisuus2) | | |
 | [Ominaisuus 3](ominaisuus3) | | |
+
+## Testitapaukset
+
+* [Testitapaus 1](test1)
+* [Testitapaus 2](test2)
+* [Testitapaus 3](test3)
+* [Testitapaus 4](test4)
+* [Testitapaus 5](test5)
