@@ -41,6 +41,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](https://github.com/K8727/suuntestaus/wiki/test1)  | REQ006  |  |
-| [Testitapaus 3](https://github.com/K8727/suuntestaus/wiki/test3)  | [Use case 2](https://github.com/K8727/suuntestaus/wiki/k%C3%A4ytt%C3%B6tapaus2) |  |
+| [Testitapaus 3](https://github.com/K8727/suuntestaus/wiki/test3)  | REQ004 |  |
 
 
