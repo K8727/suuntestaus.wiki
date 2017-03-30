@@ -58,7 +58,7 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 * [OPINNÄYTETYÖN PALAUTUS](käyttötapaus1)
 ![](https://github.com/K8727/suuntestaus/blob/master/käyttötapaus1.png)
 
-* [Käyttötapaus](käyttötapaus2)
+* [Olli Oppilas arvioi itsensä](käyttötapaus2)
 ![](https://github.com/K8727/suuntestaus/blob/master/käyttötapaus2.png)
 
 
