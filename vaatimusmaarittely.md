@@ -64,18 +64,18 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Käyttäjä voi lisätä kommentin tiedoston yhteyteen | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Käyttäjä kirjautuu tunnuksilla Optimaan | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Käyttäjän pitää tallentaa tietonsa Optimaan | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Palvelua voi käyttää pelkällä näppäimistöllä | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Käyttäjä saa linkin suoraan sähköpostiin | Mikä osa-alue | Kuka vastaa | 
-| REQ006 | Käyttäjä pääsee omaan arviointiinsa suoraan ilman mitään kirjautumisia | Mikä osa-alue | Kuka vastaa | 
-| REQ007 | Käyttäjä voi klikata linkkia suoraan sähköpostista | Mikä osa-alue | Kuka vastaa | 
-| REQ008 | Käyttäjä voi muuttaa tarvittaessa sähköpostiosoitteensa mihin viestin haluaa | Mikä osa-alue | Kuka vastaa | 
-| REQ009 | Käyttäjän tiedot ovat palvelussa ja sähköpostiosoite haetaan näkyville automaattisesti | Mikä osa-alue | Kuka vastaa | 
-| REQ010 | Kieli voitava valita suomen, ruotsin ja englannin väliltä | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Käyttäjä voi lisätä kommentin tiedoston yhteyteen |
+| REQ002 | Käyttäjä kirjautuu tunnuksilla Optimaan |
+| REQ003 | Käyttäjän pitää tallentaa tietonsa Optimaan |
+| REQ004 | Palvelua voi käyttää pelkällä näppäimistöllä |
+| REQ005 | Käyttäjä saa linkin suoraan sähköpostiin |
+| REQ006 | Käyttäjä pääsee omaan arviointiinsa suoraan ilman mitään kirjautumisia |
+| REQ007 | Käyttäjä voi klikata linkkia suoraan sähköpostista |
+| REQ008 | Käyttäjä voi muuttaa tarvittaessa sähköpostiosoitteensa mihin viestin haluaa |
+| REQ009 | Käyttäjän tiedot ovat palvelussa ja sähköpostiosoite haetaan näkyville automaattisesti |
+| REQ010 | Kieli voitava valita suomen, ruotsin ja englannin väliltä | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
