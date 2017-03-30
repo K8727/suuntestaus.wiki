@@ -37,7 +37,7 @@ Opiskelija Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on a
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 * [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
-* [Opiskelija Olli](Asiakasprofiili-Olli-Opiskelija)
+* [Oppilas Olli](Asiakasprofiili-Olli-Opiskelija)
 * [Opiskelija Outi](Asiakasprofiili-Outi-Opiskelija)
 * [Yritys XYZ](Asiakasprofiili-Yritys-XYZ)
 * [Paha Hakkeri](Asiakasprofiili-Paha-Hakkeri)
