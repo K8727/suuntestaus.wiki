@@ -9,13 +9,13 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Testataan palvelun helppokäyttöisyyttä. Mitataan paljonko aikaa menee arvioinnin palauttamiseen ilman ohjeita.
 
 ### Lähde testille
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+* REQK002
 
 ### Alkutilanne (Pre-state): 
 
@@ -26,23 +26,22 @@ Minkä pohjalta testi on suunniteltu?
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Mennään palvelun sivuille
+ 2. Valitaan kieli 
+ 3. Mennään arvostelusivulle
+ 4. Täytetään arvionti
+ 5. Palautetaan arviointi
+ 
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Otetaan aikaa paljonko suoritus kestää
 
 ### Testin lopputilanne (End-State)
 
+Arviointi palautettu
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Kesto alle 30 minuuttia
+* FAIL: Kesto yli 30 minuuttia
