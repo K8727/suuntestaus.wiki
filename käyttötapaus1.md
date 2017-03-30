@@ -1,6 +1,6 @@
 ## OPINNÄYTETYÖN PALAUTUS
 
-Olli Opiskelija palauttaa opinnäytetyön optimaan, josta se ladataan pilveen talteen arvioitavien käytettäväksi.
+Olli Oppilas palauttaa opinnäytetyön optimaan, josta se ladataan pilveen talteen arvioitavien käytettäväksi.
 
 ## Kuva
 
@@ -17,19 +17,19 @@ Olli Opiskelija palauttaa opinnäytetyön optimaan, josta se ladataan pilveen ta
 	
 ### Käyttäjäroolit
 
-  * Olli Opiskelija/käyttäjä kaikki oikeudet
+  * Olli Oppilas/käyttäjä kaikki oikeudet
   * Palvelu lukuoikeus optimaan 
   * Palvelu kaikki oikeudet pilveen
 
 ### Esitiedot/ehdot	
 
-  * Olli Opiskelija on kirjautunut optimaan omilla tunnuksillaan.
+  * Olli Oppilas on kirjautunut optimaan omilla tunnuksillaan.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Olli Opiskelija kirjautuu optimaan omilla tunnuksillaan
+  * 1	Olli Oppilas kirjautuu optimaan omilla tunnuksillaan
 (P1)
-  * 2	Olli Opiskelija lataa opinnäytetyön sille tarkoitettuun kansioon ja lisää halutessaan kommentin
+  * 2	Olli Oppilas lataa opinnäytetyön sille tarkoitettuun kansioon ja lisää halutessaan kommentin
 (P2)
   * 3	Palvelu saa optimasta tarvittavat tiedot optimasta ja opinnäytetyön joka tallennetaan pilveen talteen arvostelijoita varten.
 (P3)
@@ -55,7 +55,7 @@ Sähköpostin lähetys ei onnistu. Palvelu yrittää uudelleen niin pitkään, e
 	
 ### Lopputulos	
 
-Olli Opiskelija tallensi opinnäytetyön optimaan, josta palvelu latasi sen pilveen ja lähetti Olli Opiskelijalle varmistuksen onnistuneesta tallentamisesta sähköpostiin. 
+Olli Oppilas tallensi opinnäytetyön optimaan, josta palvelu latasi sen pilveen ja lähetti Olli Oppilaalle varmistuksen onnistuneesta tallentamisesta sähköpostiin. 
 
 ### Käyttötiheys	
 
