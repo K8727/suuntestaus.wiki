@@ -55,7 +55,7 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-* [Käyttötapaus](käyttötapaus1)
+* [OPINNÄYTETYÖN PALAUTUS](käyttötapaus1)
 ![](https://github.com/K8727/suuntestaus/blob/master/käyttötapaus1.png)
 
 * [Käyttötapaus](käyttötapaus2)
