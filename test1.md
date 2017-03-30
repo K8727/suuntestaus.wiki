@@ -1,16 +1,16 @@
-### Testitapaus ID  : TCID1234
-
-  * Testitapauksen suunnittelija: xxxx
+### Testitapaus ID  : TCID0001
+  * Testitapauksen suunnittelija: Miikka Mutanen
   * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Luontipvm : 30.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 30.03.2017 - Miikka Mutanen - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
 Mitä pyritään tarkistamaan/testaamaan?
+
 
 ### Lähde testille
 
