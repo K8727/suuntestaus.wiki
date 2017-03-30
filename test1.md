@@ -22,8 +22,6 @@ Pääseekö käyttäjä omaan arviointiinsa suoraan ilman mitään kirjautumisia
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
-
  1. Arvioija saa sähköpostiviestin palvelulta, jossa linkki palveluun
  2. Arvioija painaa personoitua linkkiä sähköpostiviestistä
  3. Arvioija saapuu palvelun etusivulle, jossa arvioijan tietoja
