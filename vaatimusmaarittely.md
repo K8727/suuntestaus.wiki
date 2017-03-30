@@ -86,39 +86,38 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQS001 | Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana | Suorituskyky | Kuka vastaa | 
-| REQS002 | Palvelun toimittava vanhemmallakin raudalla | Suorituskyky | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQS001 | Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana |
+| REQS002 | Palvelun toimittava vanhemmallakin raudalla |
 
 
 ### Muut?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQL001 | Linkin on saavuttava sähköpostiin 12 tunnin sisällä | Luotettavuus | Kuka vastaa | 
-| REQL002 | Opinnäytetyö voi olla .docx | Luotettavuus | Kuka vastaa | 
-| REQL003 | Opinnäytetyö voi olla .pdf | Luotettavuus | Kuka vastaa | 
-| REQL004 | Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana | Luotettavuus | Kuka vastaa | 
-| REQL005 | Opinnäytetyö ei voi olla mikään muu tiedosto | Luotettavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQL001 | Linkin on saavuttava sähköpostiin 12 tunnin sisällä |
+| REQL002 | Opinnäytetyö voi olla .docx |
+| REQL003 | Opinnäytetyö voi olla .pdf |
+| REQL004 | Tallentaminen pitää toimia 50 yhtäaikaisen käyttäjänkin aikana |
+| REQL005 | Opinnäytetyö ei voi olla mikään muu tiedosto |
 
 
-### Tietoturva?
+### Tietoturva
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQT001 | Linkkiä ei voida päätellä tai arvata mistään | Tietoturva | Kuka vastaa | 
-| REQT002 | Palvelu käyttää https-salausta | Tietoturva | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQT001 | Linkkiä ei voida päätellä tai arvata mistään |
+| REQT002 | Palvelu käyttää https-salausta |
 
 
 ### Käytettävyys
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQK001 | Varmistusviestin oltava helppo lukuinen | Käytettävyys | Kuka vastaa | 
-| REQK002 | Fontin on oltava comic sans | Käytettävyys | Kuka vastaa | 
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQK001 | Varmistusviestin oltava helppo lukuinen |
+| REQK002 | Fontin on oltava comic sans |
 
 
 ## Palvelu MockUp-prototyyppi
