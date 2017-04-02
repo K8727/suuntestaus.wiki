@@ -123,7 +123,7 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 ## Palvelu MockUp-prototyyppi
 
 
-![Palvelun proto](https://ninjamock.com/s/5G9NL)
+* [Palvelun proto](https://ninjamock.com/s/5G9NL)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
