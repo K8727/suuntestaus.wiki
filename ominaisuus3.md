@@ -22,7 +22,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 
-![](https://github.com/K8727/suuntestaus/blob/master/arvioijalleemail.PNG)
+![](https://github.com/K8727/suuntestaus/blob/master/varmistus.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
