@@ -20,7 +20,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://github.com/K8727/suuntestaus/blob/master/arviointi.PNG)
+![](https://github.com/K8727/suuntestaus/blob/master/opionn%C3%A4ytety%C3%B6pilveen.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
