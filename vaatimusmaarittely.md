@@ -123,9 +123,7 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 ## Palvelu MockUp-prototyyppi
 
 
-TODO:piirtele
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![Palvelun proto](https://ninjamock.com/s/5G9NL)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
