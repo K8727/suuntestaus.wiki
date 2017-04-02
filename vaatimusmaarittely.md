@@ -124,7 +124,7 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 
 
 * [Palvelun proto](https://ninjamock.com/s/5G9NL)
-
+![](https://github.com/K8727/suuntestaus/blob/master/arviointi.PNG)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
