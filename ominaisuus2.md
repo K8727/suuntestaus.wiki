@@ -20,7 +20,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://github.com/K8727/suuntestaus/blob/master/arvioijalleemail.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
