@@ -35,9 +35,7 @@ Toimittajana toimii Jamkin opiskelija Miikka Mutanen
 
 Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön, linkin arviointikriteereihin ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvioijat lukevat opinnäytetyön(koneella tai tulostaen) ja menevät sen jälkeen yksilöidyn linkin kautta arviointityökaluun täyttämään arvioinnin ja palauttamaan sen. Arvioija saa palautuksesta vahvistuksen emailiin. Arvostelujen ollessa valmiita Oppilas Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. (Opiskelija korjaa työtä tarvittaessa ja palauttaa työn uudestaan). Lopulta arvioijien kokouksen jälkeen ja arvosanan kirjauduttua Asioon Olli pääsee ansaitulle palkinto oluelle.
 
-## Touchpoint
 
-![](https://github.com/K8727/suuntestaus/blob/master/touchpoint.png)
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 * [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
@@ -56,6 +54,10 @@ Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arvi
 Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvostelujen ollessa valmiita Oppilas Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. 
 
 ![](https://github.com/K8727/suuntestaus/blob/master/asiakaspolku.png)
+
+## Touchpoint
+
+![](https://github.com/K8727/suuntestaus/blob/master/touchpoint.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
