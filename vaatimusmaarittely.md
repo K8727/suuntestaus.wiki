@@ -7,6 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](#asiakaspolku-customer-journey)
+* [Touchpoint](#touchpoint)
 * [Yleinen käyttötapaus](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
@@ -34,6 +35,9 @@ Toimittajana toimii Jamkin opiskelija Miikka Mutanen
 
 Oppilas Olli on loppusuoralla valmistumista ja hänen opinnäytetyönsä on arviointia vaille valmis. Hän palauttaa opinnäytetyön sen hetkisen version optimaan ja saa palautuksesta varmistuksen emailiin. Optima lähettää työn saapumisesta ilmoituksen arvostelijoille emailiin, joka sisältää latauslinkin opinnäytetyöhön, linkin arviointikriteereihin ja yksilöidyn linkin arviointityökaluun(jokaiselle arvioijalle oma linkki). Arvioijat lukevat opinnäytetyön(koneella tai tulostaen) ja menevät sen jälkeen yksilöidyn linkin kautta arviointityökaluun täyttämään arvioinnin ja palauttamaan sen. Arvioija saa palautuksesta vahvistuksen emailiin. Arvostelujen ollessa valmiita Oppilas Olli saa siitä tiedon emailiin ja pääsee palautteeseen käsiksi optimasta käsin. (Opiskelija korjaa työtä tarvittaessa ja palauttaa työn uudestaan). Lopulta arvioijien kokouksen jälkeen ja arvosanan kirjauduttua Asioon Olli pääsee ansaitulle palkinto oluelle.
 
+## Touchpoint
+
+![](https://github.com/K8727/suuntestaus/blob/master/touchpoint.png)
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 * [Ohjaaja Olivia](Asiakasprofiili-Olivia-Ohjaaja)
